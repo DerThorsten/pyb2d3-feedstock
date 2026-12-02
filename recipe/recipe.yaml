@@ -1,6 +1,6 @@
 context:
   name: pyb2d3
-  version: "1.0.0"
+  version: "1.2.0"
 
 recipe:
   name: pyb2d3
@@ -8,7 +8,7 @@ recipe:
 
 source:
   url: https://github.com/DerThorsten/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c3d3b4da6d8ab49946f290ff4ab864b9c0143c82d81df7f893ab03a0e4162cd9
+  sha256: 4c82a304a8bf1b794710ca933f5847b2c87d5914a172bad92ca78c709eed982d
 
 
 build:
